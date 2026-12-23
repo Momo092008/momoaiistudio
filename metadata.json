@@ -1,0 +1,6 @@
+{
+  "name": "Momo AI Studio",
+  "description": "100% offline Hindi & English cartoon story video maker with local story builder, on-device voice narration, music, SFX, captions, and real MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Momo AI Studio</string>
+    <string name="studio_tagline">Offline Hindi &amp; English Cartoon Story Maker</string>
+    <string name="tab_create">Create</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_library">Library</string>
+    <string name="prompt_hint">Write your story idea in हिंदी or English…</string>
+    <string name="btn_generate_story">Create 3-Scene Story</string>
+    <string name="btn_render_mp4">Render Real MP4</string>
+    <string name="btn_preview">Preview</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_download_mp4">Download MP4</string>
+    <string name="btn_share_mp4">Share</string>
+    <string name="btn_regenerate">Regenerate</string>
+    <string name="btn_edit_scene">Edit</string>
+    <string name="empty_library_title">No Cartoon Stories Yet</string>
+    <string name="empty_library_body">Create your first Hindi or English 3-scene cartoon story and render it to a real playable MP4 video offline.</string>
+</resources>
